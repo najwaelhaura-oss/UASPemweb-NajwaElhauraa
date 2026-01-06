@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> HOME | The Meltzy🍰</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8e8f0;
+            color: #c71585;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Dancing Script', cursive;
+        }
+        .navbar {
+            background: linear-gradient(90deg, #ffb6c1, #ffe4e1);
+            box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5);
+            border-bottom: 3px solid #ffb6c1;
+            animation: pulse 2s infinite;
+        }
+        .navbar-brand, .nav-link {
+            color: #c71585 !important;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #ff69b4 !important;
+            transform: scale(1.1);
+            text-shadow: 0 0 10px rgba(255, 182, 193, 0.8);
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5); }
+            50% { box-shadow: 0 4px 15px rgba(255, 182, 193, 0.7); }
+            100% { box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5); }
+        }
+        .section {
+            padding: 60px 0;
+            min-height: 100vh;
+        }
+        .hero {
+            background: radial-gradient(circle, #ffe4e1, #ffb6c1);
+            color: #c71585;
+            text-align: center;
+            padding: 50px 0;
+            animation: subtlePulse 3s infinite;
+        }
+        .banner-img {
+            width: 100%;
+            max-width: 900px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #ffb6c1;
+            box-shadow: 0 6px 20px rgba(255, 182, 193, 0.6), 0 0 30px rgba(255, 182, 193, 0.4);
+            transition: all 0.3s ease;
+        }
+        .banner-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 182, 193, 0.8), 0 0 40px rgba(255, 182, 193, 0.6);
+        }
+        @keyframes subtlePulse {
+            0% { background: radial-gradient(circle, #ffe4e1, #ffb6c1); }
+            50% { background: radial-gradient(circle, #ffb6c1, #ffe4e1); }
+            100% { background: radial-gradient(circle, #ffe4e1, #ffb6c1); }
+        }
+        .greeting {
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            font-style: italic;
+            background: radial-gradient(circle, rgba(255, 182, 193, 0.9), rgba(255, 228, 225, 0.7));
+            color: #c71585;
+            padding: 15px 20px;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(255, 182, 193, 0.5), 0 0 20px rgba(255, 182, 193, 0.3);
+            border: 2px solid #ffb6c1;
+            display: inline-block;
+            animation: fadeIn 2s ease-in-out;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            max-width: 90%;
+            margin: 0 auto;
+        }
+        .greeting:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 182, 193, 0.7), 0 0 30px rgba(255, 182, 193, 0.5);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .cake-cards {
+            margin-top: 40px;
+        }
+        .card {
+            border: 20px solid #ffb6c1;
+            border-radius: 20px;
+            box-shadow: 10 4px 8px rgba(0,0,0,0.1);
+        }
+        .card-img-top {
+            height: 200px;
+            weight: 500px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+        footer {
+            background: linear-gradient(90deg, #ffb6c1, #ffe4e1);
+            color: #c71585;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #ffb6c1;
+            box-shadow: 0 -4px 10px rgba(255, 182, 193, 0.5);
+            animation: bounceIn 1s ease-out;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0.9); opacity: 0; }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">The Meltzy🍰</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT US</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">PRODUCT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Beranda -->
+    <section id="home" class="section hero">
+        <div class="container">
+            <div id="greeting" class="greeting"></div>
+            <img src="The meltzy.jpg" alt="Banner Toko Kue Pink" class="banner-img">
+            <h1>Welcome, The Meltzyan!</h1>
+            <p class="lead">Nikmati kue dan pastry lezat dengan nuansa pink pastel yang manis dan menggoda. Beli sekarang!</p>
+            <a href="about.html" class="btn btn-light btn-lg" style="border-color: #ffb6c1; color: #c71585;">Explore</a>
+
+            <!-- Konten-->
+            <div class="cake-cards">
+                <h1>Best Seller</h1>
+                <div class="row">
+                    <div class="col-md-3 mb-4">
+                        <div class="card">
+                            <img src="burnt ck.jpg" class="card-img-top" alt="burnt cheese cake">
+                            <div class="card-body">
+                                <h5 class="card-title">🧀 Burnt Cheese Cake</h5>
+                                <p class="card-text">Burnt cheese cake memiliki cita rasa creamy dengan bagian atas yang sedikit karamelisasi, menghadirkan perpaduan rasa manis dan gurih yang khas serta tekstur lembut di setiap gigitan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="card">
+                            <img src="puff pastry.jpg" class="card-img-top" alt="Puff pastry">
+                            <div class="card-body">
+                                <h5 class="card-title">🥐 Puff Pastry</h5>
+                                <p class="card-text">Puff pastry adalah kue berlapis dengan tekstur renyah di luar dan lembut di dalam, dibuat dari adonan berlapis mentega berkualitas yang dipanggang hingga keemasan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="card">
+                            <img src="crepe.jpg" class="card-img-top" alt="crepe">
+                            <div class="card-body">
+                                <h5 class="card-title">🍰 Mille Crepe</h5>
+                                <p class="card-text">Mille crepe merupakan kue berlapis tipis yang disusun rapi dengan krim lembut di setiap lapisan, menghasilkan rasa ringan, halus, dan tampilan yang elegan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="card">
+                            <img src="cupcake.jpg" class="card-img-top" alt="cupcake">
+                            <div class="card-body">
+                                <h5 class="card-title">🧁 Cupcake</h5>
+                                <p class="card-text">Cupcake adalah kue mini yang lembut dengan topping krim manis dan dekorasi menarik, cocok sebagai camilan maupun sajian spesial untuk berbagai momen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Najwa Elhaura | 251011700068 | 01SIFP001.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // JavaScript untuk greeting (salin dari sebelumnya)
+        function updateGreeting() {
+            const now = new Date();
+            const hour = now.getHours();
+            const minute = now.getMinutes().toString().padStart(2, '0');
+            const second = now.getSeconds().toString().padStart(2, '0');
+            const day = now.getDay();
+            const date = now.getDate();
+            const month = now.getMonth();
+            const year = now.getFullYear();
+            const days = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+            const dayName = days[day];
+            const months = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+            const monthName = months[month];
+            let greetingText = '';
+            if (hour >= 6 && hour < 12) {
+                greetingText = 'Selamat Pagi';
+            } else if (hour >= 12 && hour < 15) {
+                greetingText = 'Selamat Siang';
+            } else if (hour >= 15 && hour < 18) {
+                greetingText = 'Selamat Sore';
+            } else {
+                greetingText = 'Selamat Malam';
+            }
+            const fullGreeting = `${greetingText}! Hari ${dayName}, ${date} ${monthName} ${year} - Jam ${hour}:${minute}:${second}`;
+            document.getElementById('greeting').innerText = fullGreeting;
+        }
+        updateGreeting();
+        setInterval(updateGreeting, 1000);
+    </script>
+</body>
+</html>

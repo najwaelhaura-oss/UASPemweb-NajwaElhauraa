@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCT | The Meltzy🍰</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8e8f0;
+            color: #c71585;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Dancing Script', cursive;
+        }
+        .navbar {
+            background: linear-gradient(90deg, #ffb6c1, #ffe4e1);
+            box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5);
+            border-bottom: 3px solid #ffb6c1;
+            animation: pulse 2s infinite;
+        }
+        .navbar-brand, .nav-link {
+            color: #c71585 !important;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #ff69b4 !important;
+            transform: scale(1.1);
+            text-shadow: 0 0 10px rgba(255, 182, 193, 0.8);
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5); }
+            50% { box-shadow: 0 4px 15px rgba(255, 182, 193, 0.7); }
+            100% { box-shadow: 0 4px 10px rgba(255, 182, 193, 0.5); }
+        }
+        .section {
+            padding: 60px 0;
+            min-height: 100vh;
+        }
+        .hero {
+            background: radial-gradient(circle, #ffe4e1, #ffb6c1);
+            color: #c71585;
+            text-align: center;
+            padding: 50px 0;
+            animation: subtlePulse 3s infinite;
+        }
+        .gallery-card {
+            background: linear-gradient(135deg, rgba(255, 228, 225, 0.9), rgba(255, 182, 193, 0.7)); 
+            border: 2px solid #ffb6c1;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(255, 182, 193, 0.4);
+            padding: 15px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        .gallery-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 182, 193, 0.6);
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .gallery-card h5 {
+            margin-top: 10px;
+            color: #c71585;
+            font-weight: 600;
+        }
+        .gallery-card p {
+            font-size: 14px;
+            color: #c71585;
+        }
+        footer {
+            background: linear-gradient(90deg, #ffb6c1, #ffe4e1);
+            color: #c71585;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #ffb6c1;
+            box-shadow: 0 -4px 10px rgba(255, 182, 193, 0.5);
+            animation: bounceIn 1s ease-out;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0.9); opacity: 0; }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">The Meltzy🍰</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT US</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">PRODUCT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+   <!-- Gallery -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h1 class="text-center mb-4">Product</h1>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-card">
+                        <img src="cookie.jpg" alt="cookie">
+                        <h3>Cookie</h3>
+                        <p>Cookies dibuat dengan tekstur renyah di luar dan lembut di dalam, dipadukan dengan rasa manis yang pas dan aroma mentega yang menggugah selera.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-card">
+                        <img src="cromboloni.jpg" alt="Cromboloni">
+                        <h3>Cromboloni</h3>
+                        <p>Cromboloni merupakan perpaduan croissant dan bomboloni dengan lapisan luar yang renyah, isian lembut di dalam, serta cita rasa modern yang kaya dan memanjakan.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-card">
+                        <img src="tiramisu.jpg" alt="Tiramisu">
+                        <h3>Tiramisu</h3>
+                        <p>Tiramisu adalah dessert klasik dengan lapisan krim mascarpone yang lembut, dipadukan dengan aroma kopi yang khas dan sentuhan cokelat yang elegan.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-card">
+                        <img src="rollcake.jpg" alt="Rollcake">
+                        <h3> Rollcake</h3>
+                        <p>Roll cake memiliki tekstur lembut dan ringan, digulung rapi dengan isian krim manis yang seimbang, cocok dinikmati kapan saja.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-card">
+                        <img src="bolu.jpg" alt="Bolu">
+                        <h3>Bolu</h3>
+                        <p>Bolu dibuat dengan tekstur empuk dan rasa manis yang lembut, menggunakan bahan berkualitas untuk menghadirkan kelezatan yang sederhana namun istimewa.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-card">
+                        <img src="donat.jpg" alt="Donat">
+                        <h3>Donat</h3>
+                        <p>Donat memiliki tekstur empuk dengan lapisan luar yang halus, diperkaya berbagai topping menarik yang menambah cita rasa dan tampilan menggoda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Najwa Elhaura | 251011700068 | 01SIFP001.</p>
+    </footer>
+
+     <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
